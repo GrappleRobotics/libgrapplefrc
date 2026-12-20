@@ -2,6 +2,9 @@
 
 libgrapplefrc is the RoboRIO library for Grapple devices.
 
+## 2027 - Deprecated
+This library is now deprecated due to 2027 changes to support the SystemCore. In 2027, we're unifying the stack for the robot code and configuration management. You can find the latest release here: https://github.com/GrappleRobotics/Binaries/releases#release-frc-tools-27.0.0 (source coming soon)
+
 ## Installing
 If you wish to use libgrapplefrc, use "Manage Vendor Libraries" in VSCode to install from URL https://storage.googleapis.com/grapple-frc-maven/libgrapplefrc2025.json.
 
