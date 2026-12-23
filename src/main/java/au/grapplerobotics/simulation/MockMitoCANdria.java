@@ -44,6 +44,7 @@ public class MockMitoCANdria implements MitoCANdriaInterface {
 
   /**
    * Get the voltage of a channel at this point in time.
+   * Note: only the adjustable channel can be targetted by this method.
    * @param channel The channel. Must be one of MitoCANdria.MITOCANDRIA_CHANNEL_*
    * @throws CouldNotGetException Throws when the channel is out-of-bounds (not a valid channel)
    * @return The voltage of the given channel in Volts, or empty if the MitoCANdria is not yet
@@ -51,7 +52,7 @@ public class MockMitoCANdria implements MitoCANdriaInterface {
    */
   @Override
   public OptionalDouble getChannelVoltage(int channel) throws CouldNotGetException {
-    return _channelVoltage[5];
+    return _channelVoltage[4];
   }
 
   /**
